@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# fila: ejecuta tareas pesadas de a una, con prioridad baja y límite de tiempo.
+# Uso:   fila COMANDO [ARGUMENTOS...]
+# Límite: LIMITE=30m fila COMANDO   (por defecto, 2 horas)
+# Linux. Cada tarea espera a que termine la anterior.
+set -euo pipefail
+[ $# -gt 0 ] || { echo "Uso: fila COMANDO [ARGUMENTOS...]" >&2; exit 2; }
+candado="${XDG_RUNTIME_DIR:-/tmp}/fila-$(id -u).lock"
+exec 9>"$candado"
+if ! flock -n 9; then
+  echo "fila: hay otra tarea en curso, espero mi turno..." >&2
+  flock 9
+fi
+echo "fila: empiezo: $*" >&2
+codigo=0
+nice -n 15 ionice -c3 timeout "${LIMITE:-2h}" "$@" 9>&- || codigo=$?
+[ "$codigo" -ne 124 ] || echo "fila: la corté, pasó el límite de ${LIMITE:-2h}" >&2
+exit "$codigo"

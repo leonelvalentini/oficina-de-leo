@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# queue: runs heavy jobs one at a time, with low priority and a time limit.
+# Usage: queue COMMAND [ARGUMENTS...]
+# Limit: LIMIT=30m queue COMMAND   (default: 2 hours)
+# Linux. Each job waits for the previous one to finish.
+set -euo pipefail
+[ $# -gt 0 ] || { echo "Usage: queue COMMAND [ARGUMENTS...]" >&2; exit 2; }
+lock="${XDG_RUNTIME_DIR:-/tmp}/queue-$(id -u).lock"
+exec 9>"$lock"
+if ! flock -n 9; then
+  echo "queue: another job is running, waiting for my turn..." >&2
+  flock 9
+fi
+echo "queue: starting: $*" >&2
+code=0
+nice -n 15 ionice -c3 timeout "${LIMIT:-2h}" "$@" 9>&- || code=$?
+[ "$code" -ne 124 ] || echo "queue: stopped it, it passed the ${LIMIT:-2h} limit" >&2
+exit "$code"

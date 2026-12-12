@@ -16,6 +16,7 @@ Los archivos de cada video, listos para copiar y adaptar. Todo está hecho con C
 | 06 · El revisor / The reviewer | [`06-revisor/`](06-revisor): `revisor.md`, `reviewer.md` y el informe del reto en `reto/` |
 | 07 · Audios a texto / Voice to text | [`07-audios/`](07-audios) |
 | 08 · Cámaras sin falsas alarmas / No false alerts | [`08-camaras/`](08-camaras) |
+| 09 · La fila / The queue | [`09-fila/`](09-fila) |
 
 Las plantillas de los próximos episodios se agregan cuando sale cada video.
 
