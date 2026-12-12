@@ -1,0 +1,25 @@
+# Home Assistant: nueva automatización > Editar en YAML.
+# Necesita la integración MQTT. Cambia «entrada», «mi_puerta» y notify.mi_celular.
+alias: Persona en mi puerta de noche
+mode: single
+triggers:
+  - trigger: mqtt
+    topic: frigate/events
+conditions:
+  - condition: time
+    after: "22:00:00"
+    before: "06:00:00"
+  - condition: template
+    value_template: >-
+      {% set a = trigger.payload_json.after %}
+      {% set b = trigger.payload_json.before %}
+      {{ a.camera == 'entrada' and a.label == 'person'
+         and 'mi_puerta' in a.entered_zones
+         and 'mi_puerta' not in (b.entered_zones if b else []) }}
+actions:
+  - action: notify.send_message
+    target:
+      entity_id: notify.mi_celular
+    data:
+      message: Hay una persona en la puerta.
+  - delay: "00:05:00"

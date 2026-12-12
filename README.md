@@ -15,6 +15,7 @@ Los archivos de cada video, listos para copiar y adaptar. Todo está hecho con C
 | 05 · La alarma de mentira / Fake alarm | [`05-simulador/`](05-simulador): `simulador.py`, `simulator.py` |
 | 06 · El revisor / The reviewer | [`06-revisor/`](06-revisor): `revisor.md`, `reviewer.md` y el informe del reto en `reto/` |
 | 07 · Audios a texto / Voice to text | [`07-audios/`](07-audios) |
+| 08 · Cámaras sin falsas alarmas / No false alerts | [`08-camaras/`](08-camaras) |
 
 Las plantillas de los próximos episodios se agregan cuando sale cada video.
 

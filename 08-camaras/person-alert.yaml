@@ -1,0 +1,25 @@
+# Home Assistant: new automation > Edit in YAML.
+# Needs the MQTT integration. Change "entrance", "my_door" and notify.my_phone.
+alias: Person at my door at night
+mode: single
+triggers:
+  - trigger: mqtt
+    topic: frigate/events
+conditions:
+  - condition: time
+    after: "22:00:00"
+    before: "06:00:00"
+  - condition: template
+    value_template: >-
+      {% set a = trigger.payload_json.after %}
+      {% set b = trigger.payload_json.before %}
+      {{ a.camera == 'entrance' and a.label == 'person'
+         and 'my_door' in a.entered_zones
+         and 'my_door' not in (b.entered_zones if b else []) }}
+actions:
+  - action: notify.send_message
+    target:
+      entity_id: notify.my_phone
+    data:
+      message: There is a person at the door.
+  - delay: "00:05:00"

@@ -1,0 +1,14 @@
+# Frigate, config.yml. EJEMPLO: combina estas claves con las de tu cámara; no dupliques «cameras:».
+# «entrada» es el nombre de tu cámara. La zona cubre solo el piso frente a la puerta:
+# vuelve a dibujarla sobre tu imagen en el editor de zonas de Frigate.
+cameras:
+  entrada:
+    objects:
+      track: [person]
+    zones:
+      mi_puerta:
+        coordinates: 0.30,0.75,0.70,0.75,0.75,0.98,0.25,0.98
+        objects: [person]
+    review:
+      alerts:
+        required_zones: [mi_puerta]

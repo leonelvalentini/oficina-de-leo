@@ -1,0 +1,14 @@
+# Frigate, config.yml. EXAMPLE: merge these keys with your camera's; don't duplicate "cameras:".
+# "entrance" is your camera's name. The zone covers only the floor in front of the door:
+# draw it again on your own image in Frigate's zone editor.
+cameras:
+  entrance:
+    objects:
+      track: [person]
+    zones:
+      my_door:
+        coordinates: 0.30,0.75,0.70,0.75,0.75,0.98,0.25,0.98
+        objects: [person]
+    review:
+      alerts:
+        required_zones: [my_door]
