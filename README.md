@@ -11,6 +11,9 @@ Los archivos de cada video, listos para copiar y adaptar. Todo está hecho con C
 |---|---|
 | 02 · Reglas / Rules | [`02-reglas/`](02-reglas) |
 | 03 · Memoria / Memory | [`03-memoria/`](03-memoria) |
+| 04 · Mi primer empleado / First employee | [`04-primer-empleado/`](04-primer-empleado): `investigador.md`, `researcher.md` |
+| 05 · La alarma de mentira / Fake alarm | [`05-simulador/`](05-simulador): `simulador.py`, `simulator.py` |
+| 06 · El revisor / The reviewer | [`06-revisor/`](06-revisor): `revisor.md`, `reviewer.md` y el informe del reto en `reto/` |
 
 Las plantillas de los próximos episodios se agregan cuando sale cada video.
 
