@@ -4,19 +4,20 @@ Los archivos de cada video, listos para copiar y adaptar. Todo está hecho con C
 *Templates from each video, ready to copy. Files ending in `-en` are in English.*
 
 ▶️ Canal / Channel: https://www.youtube.com/@LaOficinadeLeo
+📺 Temporada 1 completa / Full season 1 (audio en español, subtítulos en inglés · Spanish audio, English subtitles): https://www.youtube.com/playlist?list=PLWpHdFoTwsq0
 
 ## Temporada 1 · Armo mi oficina
 
 | Episodio | Archivos |
 |---|---|
-| 02 · Reglas / Rules | [`02-reglas/`](02-reglas) |
-| 03 · Memoria / Memory | [`03-memoria/`](03-memoria) |
-| 04 · Mi primer empleado / First employee | [`04-primer-empleado/`](04-primer-empleado): `investigador.md`, `researcher.md` |
-| 05 · La alarma de mentira / Fake alarm | [`05-simulador/`](05-simulador): `simulador.py`, `simulator.py` |
-| 06 · El revisor / The reviewer | [`06-revisor/`](06-revisor): `revisor.md`, `reviewer.md` y el informe del reto en `reto/` |
-| 07 · Audios a texto / Voice to text | [`07-audios/`](07-audios) |
-| 08 · Cámaras sin falsas alarmas / No false alerts | [`08-camaras/`](08-camaras) |
-| 09 · La fila / The queue | [`09-fila/`](09-fila) |
+| [02 · Reglas / Rules](https://youtu.be/5ANg2oAyebM) | [`02-reglas/`](02-reglas) |
+| [03 · Memoria / Memory](https://youtu.be/3bq04EcuDdg) | [`03-memoria/`](03-memoria) |
+| [04 · Mi primer empleado / First employee](https://youtu.be/Fu8zyI1drmc) | [`04-primer-empleado/`](04-primer-empleado): `investigador.md`, `researcher.md` |
+| [05 · La alarma de mentira / Fake alarm](https://youtu.be/Z5r6HYEYocQ) | [`05-simulador/`](05-simulador): `simulador.py`, `simulator.py` |
+| [06 · El revisor / The reviewer](https://youtu.be/O95Wn0nUmv8) | [`06-revisor/`](06-revisor): `revisor.md`, `reviewer.md` y el informe del reto en `reto/` |
+| [07 · Audios a texto / Voice to text](https://youtu.be/kgE6QZajou4) | [`07-audios/`](07-audios) |
+| [08 · Cámaras sin falsas alarmas / No false alerts](https://youtu.be/FH_H0JiPSkQ) | [`08-camaras/`](08-camaras) |
+| [09 · La fila / The queue](https://youtu.be/XSA1WAS8dCQ) | [`09-fila/`](09-fila) |
 
 Las plantillas de los próximos episodios se agregan cuando sale cada video.
 
