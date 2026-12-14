@@ -19,6 +19,12 @@ Los archivos de cada video, listos para copiar y adaptar. Todo está hecho con C
 | [08 · Cámaras sin falsas alarmas / No false alerts](https://youtu.be/FH_H0JiPSkQ) | [`08-camaras/`](08-camaras) |
 | [09 · La fila / The queue](https://youtu.be/XSA1WAS8dCQ) | [`09-fila/`](09-fila) |
 
+## Temporada 2
+
+| Episodio | Archivos |
+|---|---|
+| 11 · La agenda | [`11-agenda/`](11-agenda): `resumen-manana.md` |
+
 Las plantillas de los próximos episodios se agregan cuando sale cada video.
 
 ## Cómo usarlas
