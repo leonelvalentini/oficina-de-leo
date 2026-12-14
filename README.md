@@ -24,6 +24,7 @@ Los archivos de cada video, listos para copiar y adaptar. Todo está hecho con C
 | Episodio | Archivos |
 |---|---|
 | 11 · La agenda | [`11-agenda/`](11-agenda): `resumen-manana.md` |
+| 13 · El correo difícil | [`13-hilo/`](13-hilo): `hilo-y-borradores.md` |
 
 Las plantillas de los próximos episodios se agregan cuando sale cada video.
 
